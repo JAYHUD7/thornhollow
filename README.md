@@ -44,7 +44,8 @@ An unofficial native Windows port of *Star Fox Adventures* (GameCube), running w
 - **Controller support**, with buttons you can change.
 - **360° free camera**, photo mode and 20 screen filters.
 - **HD textures**, floor and water reflections, and the Better Aiming mod built in. You can add your own texture pack too.
-- **Optional cheats**, trophies, quick saves and save backups that also work with Pocket-Hollow.
+- **64 trophies** with a Trophies page in the launcher (new in 1.3.0).
+- **Optional cheats**, quick saves and save backups that also work with Pocket-Hollow.
 
 ## Thornhollow and Foxhollow
 
@@ -64,7 +65,7 @@ Here's what is different, both ways:
 | **Play as Krystal** | Not built in | Built in |
 | **360° free camera** | Not built in | Built in |
 | **Photo mode and 20 filters** | Not built in | Built in |
-| **Cheats and 34 trophies** | Not built in | Built in |
+| **Cheats and 64 trophies** | Not built in | Built in |
 | **Picture shape** | Standard and widescreen | 4:3, 16:9, 20:9, 21:9 and 32:9, with a wider field of view |
 | **Performance display** | Not built in | FPS, graphics card, processor and temperatures |
 | **Saving extras** | Autosave, and cloud saves with an account | Quick saves, and backups that also work with Pocket-Hollow on Android |
