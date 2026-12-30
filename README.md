@@ -22,6 +22,8 @@ An unofficial native Windows port of *Star Fox Adventures* (GameCube), running w
 3. Press **SELECT DISC** and pick your own disc image of the **USA** GameCube release (iso, rvz, gcm, ciso, gcz or wia).
 4. Press **PLAY**. The first start takes longer while it prepares shaders.
 
+When a new version is out, an update button shows up under **PLAY** in the launcher (from version 1.0.1 on). Your saves, settings and disc stay as they are.
+
 In the game, press **L3 + R3** or **Esc** for the menu. The full list of controls is in `README.txt`.
 
 ## Tested
