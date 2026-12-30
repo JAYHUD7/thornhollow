@@ -2,6 +2,9 @@
 
 # Thornhollow
 
+> [!IMPORTANT]
+> **Thornhollow isn't trying to replace [Foxhollow](https://foxhollow.dev).** The Foxhollow team did the hard work of bringing this game to PC, and Thornhollow only exists because of it. I loved what they made and just really wanted to add things to it for myself, so I'm sharing it in case someone else enjoys it too. If you haven't tried Foxhollow, please do.
+
 An unofficial native Windows port of *Star Fox Adventures* (GameCube), running without an emulator. It is built on [Foxhollow](https://github.com/JackPriceBurns/foxhollow) and shares its features with [Pocket-Hollow](https://github.com/JAYHUD7/pocket-hollow), the Android version.
 
 **You need your own copy of the game.** No game files are included.
@@ -16,8 +19,6 @@ An unofficial native Windows port of *Star Fox Adventures* (GameCube), running w
 - **Optional cheats**, trophies, quick saves and save backups that also work with Pocket-Hollow.
 
 ## Thornhollow and Foxhollow
-
-**Thornhollow isn't trying to replace [Foxhollow](https://foxhollow.dev).** The Foxhollow team did the hard work of bringing this game to PC, and Thornhollow only exists because of it. I loved what they made and just really wanted to add things to it for myself, so I'm sharing it in case someone else enjoys it too. If you haven't tried Foxhollow, please do.
 
 Here's what is different, both ways:
 
