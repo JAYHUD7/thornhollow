@@ -24,7 +24,7 @@ Thornhollow wouldn't exist without [Foxhollow](https://foxhollow.dev). Foxhollow
 | **Goal** | True to the original, bugs included | High frame rates and extras |
 | **Frame rate** | Made for 60 FPS | 60 to 240 FPS at normal game speed |
 | **Systems** | Windows, Mac and Linux | Windows only |
-| **HD textures and HUD** | Not included | Included, can be turned off |
+| **HD textures and HUD** | Separate mods | Included, can be turned off |
 | **Better Aiming** | Separate mod | Included |
 | **360° free camera, photo mode, filters** | Not built in | Built in |
 | **Changing settings** | Mostly before you start | In the launcher or while you play |
