@@ -1,6 +1,6 @@
 <p align="center"><img src="logo.png" width="260" alt="Thornhollow"></p>
 
-# Thornhollow
+# Thornhollow: Star Fox Adventures for PC
 
 > [!IMPORTANT]
 > # 🦊 Not a replacement for Foxhollow
