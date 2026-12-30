@@ -36,7 +36,7 @@ An unofficial native Windows port of *Star Fox Adventures* (GameCube), running w
 ## What it does
 
 - **High frame rates:** 60, 90, 120, 144, 165, 200 or 240 FPS. Movement, physics and cutscenes are tied to time, not frames, so the game keeps its normal speed.
-- **NVIDIA DLSS and DLAA** on RTX cards, and **AMD FSR** on any modern card.
+- **NVIDIA DLSS** on RTX cards, and **AMD FSR** on any modern card. DLAA was taken out in 1.1.1 because it could freeze the graphics card and close the game.
 - **Ultrawide:** 21:9, 32:9 or matched to your monitor, with a HUD you can move to the screen edges.
 - **HDR** for HDR screens.
 - **Resolution scaling**, anisotropic filtering, 16:9 / 20:9 / 4:3 and a wider field of view.
