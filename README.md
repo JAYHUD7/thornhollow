@@ -9,6 +9,17 @@
 >
 > The Foxhollow team did the hard work of bringing this game to PC, and Thornhollow only exists because of it. I loved what they made and just really wanted to add things to it for myself, so I'm sharing it in case someone else enjoys it too. If you haven't tried Foxhollow, please do.
 
+> [!TIP]
+> # 💚 The people behind it
+>
+> ### Thornhollow is built on these people's work. Please check it out.
+>
+> - **[Foxhollow](https://github.com/JackPriceBurns/foxhollow)**: the native port this is built on
+> - **[SFA-Decomp](https://github.com/zcanann/SFA-Decomp)**: the decompilation of the game
+> - **Marcelus**: the HD textures
+> - **CYB3RTR0N**: the HD HUD and UI
+> - **derNeonLeon**: the [Better Aiming](https://github.com/derNeonLeon/foxhollow-better-aiming) mod
+
 > [!NOTE]
 > # 🤖 Made with AI
 >
@@ -16,7 +27,7 @@
 >
 > The code Thornhollow adds on top of Foxhollow was written with AI (Claude). I chose what to add, decided how it should look and feel, and played the whole game from start to finish at 240 FPS, sending back every bug I found until it was fixed.
 >
-> That's how one person could add this much to a game they love. The decompilation, Foxhollow and the included mods and textures are other people's work, credited below.
+> That's how one person could add this much to a game they love. The decompilation, Foxhollow and the included mods and textures are other people's work, credited above.
 
 An unofficial native Windows port of *Star Fox Adventures* (GameCube), running without an emulator. It is built on [Foxhollow](https://github.com/JackPriceBurns/foxhollow) and shares its features with [Pocket-Hollow](https://github.com/JAYHUD7/pocket-hollow), the Android version.
 
@@ -74,12 +85,6 @@ In the game, press **L3 + R3** or **Esc** for the menu. The full list of control
 
 The game has been played from start to finish at 240 FPS on one high-end PC (Ryzen 7 9800X3D, RTX 4090). Other hardware hasn't been tested yet, so please [report problems](https://github.com/JAYHUD7/thornhollow/issues) with your graphics card, your frame rate setting and where in the game you were.
 
-## Credits
-
-- [Foxhollow](https://github.com/JackPriceBurns/foxhollow), the native port this is built on
-- [SFA-Decomp](https://github.com/zcanann/SFA-Decomp), the decompilation
-- **Marcelus**, HD textures
-- **CYB3RTR0N**, HD HUD and UI
-- **derNeonLeon**, [Better Aiming](https://github.com/derNeonLeon/foxhollow-better-aiming)
+## Legal
 
 This is a free fan project. It isn't made, approved or supported by Nintendo or Rare, and *Star Fox Adventures* belongs to its owners.
