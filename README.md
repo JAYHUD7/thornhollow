@@ -36,6 +36,9 @@ An unofficial native Windows port of *Star Fox Adventures* (GameCube), running w
 ## What it does
 
 - **High frame rates:** 60, 90, 120, 144, 165, 200 or 240 FPS. Movement, physics and cutscenes are tied to time, not frames, so the game keeps its normal speed.
+- **NVIDIA DLSS and DLAA** on RTX cards, and **AMD FSR** on any modern card.
+- **Ultrawide:** 21:9, 32:9 or matched to your monitor, with a HUD you can move to the screen edges.
+- **HDR** for HDR screens.
 - **Resolution scaling**, anisotropic filtering, 16:9 / 20:9 / 4:3 and a wider field of view.
 - **Controller, keyboard and mouse**, with buttons and keys you can change.
 - **360° free camera**, photo mode and 20 screen filters.
@@ -52,7 +55,7 @@ Here's what is different, both ways:
 | **Frame rate** | Made for 60 FPS | 60 to 240 FPS at normal game speed |
 | **Systems** | Windows, Mac and Linux | Windows only |
 | **Game disc** | Any copy | USA version only |
-| **Download size** | Smaller | About 490 MB, because of the HD textures |
+| **Download size** | Smaller | About 550 MB, mostly the HD textures |
 | **HD textures and HUD** | Separate mods | Included, can be turned off |
 | **Better Aiming** | Separate mod | Included |
 | **Floor and water reflections** | Separate mod | Included |
@@ -61,7 +64,7 @@ Here's what is different, both ways:
 | **360° free camera** | Not built in | Built in |
 | **Photo mode and 20 filters** | Not built in | Built in |
 | **Cheats and 34 trophies** | Not built in | Built in |
-| **Picture shape** | Standard and widescreen | 4:3, 16:9 and 20:9, with a wider field of view |
+| **Picture shape** | Standard and widescreen | 4:3, 16:9, 20:9, 21:9 and 32:9, with a wider field of view |
 | **Performance display** | Not built in | FPS, graphics card, processor and temperatures |
 | **Saving extras** | Autosave, and cloud saves with an account | Quick saves, and backups that also work with Pocket-Hollow on Android |
 | **Changing settings** | Mostly before you start | In the launcher or while you play |
@@ -83,8 +86,10 @@ In the game, press **L3 + R3** or **Esc** for the menu. The full list of control
 
 ## Tested
 
-The game has been played from start to finish at 240 FPS on one high-end PC (Ryzen 7 9800X3D, RTX 4090). Other hardware hasn't been tested yet, so please [report problems](https://github.com/JAYHUD7/thornhollow/issues) with your graphics card, your frame rate setting and where in the game you were.
+The game has been played from start to finish at 240 FPS on one high-end PC (Ryzen 7 9800X3D, RTX 4090). DLSS, FSR, ultrawide and HDR are new in 1.1.0 and have had much less testing. Other hardware hasn't been tested yet, so please [report problems](https://github.com/JAYHUD7/thornhollow/issues) with your graphics card, your frame rate setting and where in the game you were.
 
 ## Legal
+
+Uses NVIDIA DLSS, © NVIDIA Corporation. NVIDIA RTX™ is a trademark of NVIDIA Corporation. Uses AMD FidelityFX Super Resolution, © Advanced Micro Devices, Inc.
 
 This is a free fan project. It isn't made, approved or supported by Nintendo or Rare, and *Star Fox Adventures* belongs to its owners.
