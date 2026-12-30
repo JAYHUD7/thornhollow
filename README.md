@@ -15,27 +15,35 @@ An unofficial native Windows port of *Star Fox Adventures* (GameCube), running w
 - **HD textures**, floor and water reflections, and the Better Aiming mod built in. You can add your own texture pack too.
 - **Optional cheats**, trophies, quick saves and save backups that also work with Pocket-Hollow.
 
-## Thornhollow or Foxhollow?
+## Thornhollow and Foxhollow
 
-Thornhollow wouldn't exist without [Foxhollow](https://foxhollow.dev). Foxhollow stays as close to the original game as it can. Thornhollow adds high frame rates and extra features on top.
+**Thornhollow isn't trying to replace [Foxhollow](https://foxhollow.dev).** The Foxhollow team did the hard work of bringing this game to PC, and Thornhollow only exists because of it. I loved what they made and just really wanted to add things to it for myself, so I'm sharing it in case someone else enjoys it too. If you haven't tried Foxhollow, please do.
+
+Here's what is different, both ways:
 
 | | Foxhollow | Thornhollow |
 |---|---|---|
-| **Goal** | True to the original, bugs included | High frame rates and extras |
+| **Goal** | True to the original, bugs included | The same game with extras added |
 | **Frame rate** | Made for 60 FPS | 60 to 240 FPS at normal game speed |
 | **Systems** | Windows, Mac and Linux | Windows only |
+| **Game disc** | Any copy | USA version only |
+| **Download size** | Smaller | About 490 MB, because of the HD textures |
 | **HD textures and HUD** | Separate mods | Included, can be turned off |
 | **Better Aiming** | Separate mod | Included |
-| **360° free camera, photo mode, filters** | Not built in | Built in |
+| **Floor and water reflections** | Separate mod | Included |
+| **Mods from other people** | Yes, installed from its launcher | Only the included ones, plus your own texture pack |
+| **Play as Krystal** | Not built in | Built in |
+| **360° free camera** | Not built in | Built in |
+| **Photo mode and 20 filters** | Not built in | Built in |
+| **Cheats and 34 trophies** | Not built in | Built in |
+| **Picture shape** | Standard and widescreen | 4:3, 16:9 and 20:9, with a wider field of view |
+| **Performance display** | Not built in | FPS, graphics card, processor and temperatures |
+| **Saving extras** | Autosave, and cloud saves with an account | Quick saves, and backups that also work with Pocket-Hollow on Android |
 | **Changing settings** | Mostly before you start | In the launcher or while you play |
-| **Mods** | Download and install from its launcher | A set of built-in mods, plus your own texture pack |
-| **Cloud saves** | Yes, with an account | No, but you can export and import saves |
 
-**Pick Foxhollow** if you want the original experience, play on Mac or Linux, or want its mods and cloud saves.
+Both have resolution scaling, a choice of graphics API, and controller and keyboard mapping.
 
-**Pick Thornhollow** if you have a high refresh rate screen, or want the extras ready to go in one download.
-
-Compared with Foxhollow 1.0.30 in December 2026. Mods can add more to Foxhollow. If something here is wrong or out of date, please [open an issue](https://github.com/JAYHUD7/thornhollow/issues).
+Compared with Foxhollow 1.0.30 in December 2026. "Not built in" means it doesn't come with it; mods may add it. If something here is wrong or out of date, please [open an issue](https://github.com/JAYHUD7/thornhollow/issues).
 
 ## Install
 
