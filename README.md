@@ -57,6 +57,12 @@ When a new version is out, an update button shows up under **PLAY** in the launc
 
 In the game, press **L3 + R3** or **Esc** for the menu. The full list of controls is in `README.txt`.
 
+## Made with AI
+
+The code Thornhollow adds on top of Foxhollow was written with AI (Claude). I chose what to add, decided how it should look and feel, and played the whole game from start to finish at 240 FPS, sending back every bug I found until it was fixed.
+
+That's how one person could add this much to a game they love. The decompilation, Foxhollow and the included mods and textures are other people's work, credited below.
+
 ## Tested
 
 The game has been played from start to finish at 240 FPS on one high-end PC (Ryzen 7 9800X3D, RTX 4090). Other hardware hasn't been tested yet, so please [report problems](https://github.com/JAYHUD7/thornhollow/issues) with your graphics card, your frame rate setting and where in the game you were.
