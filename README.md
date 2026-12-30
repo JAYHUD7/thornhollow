@@ -40,7 +40,8 @@ An unofficial native Windows port of *Star Fox Adventures* (GameCube), running w
 - **Ultrawide:** 21:9, 32:9 or matched to your monitor, with a HUD you can move to the screen edges.
 - **HDR** for HDR screens.
 - **Resolution scaling**, anisotropic filtering, 16:9 / 20:9 / 4:3 and a wider field of view.
-- **Controller, keyboard and mouse**, with buttons and keys you can change.
+- **Mouse and keyboard that play like a modern PC game** (new in 1.2.0): mouse camera and aiming, the whole item menu on the mouse, and every key and mouse button can be changed. Each key only does one thing.
+- **Controller support**, with buttons you can change.
 - **360° free camera**, photo mode and 20 screen filters.
 - **HD textures**, floor and water reflections, and the Better Aiming mod built in. You can add your own texture pack too.
 - **Optional cheats**, trophies, quick saves and save backups that also work with Pocket-Hollow.
@@ -80,13 +81,13 @@ Compared with Foxhollow 1.0.30 in December 2026. "Not built in" means it doesn't
 3. Press **SELECT DISC** and pick your own disc image of the **USA** GameCube release (iso, rvz, gcm, ciso, gcz or wia).
 4. Press **PLAY**. The first start takes longer while it prepares shaders.
 
-When a new version is out, an update button shows up under **PLAY** in the launcher (from version 1.0.1 on). Your saves, settings and disc stay as they are.
+When a new version is out, an update button shows up under **PLAY** in the launcher (from version 1.0.1 on). Your saves, settings and disc stay as they are. The launcher's **What's New** page shows what changed in each version (from 1.2.0 on).
 
 In the game, press **L3 + R3** or **Esc** for the menu. The full list of controls is in `README.txt`.
 
 ## Tested
 
-The game has been played from start to finish at 240 FPS on one high-end PC (Ryzen 7 9800X3D, RTX 4090). DLSS, FSR, ultrawide and HDR are new in 1.1.0 and have had much less testing. Other hardware hasn't been tested yet, so please [report problems](https://github.com/JAYHUD7/thornhollow/issues) with your graphics card, your frame rate setting and where in the game you were.
+The game has been played from start to finish at 240 FPS on one high-end PC (Ryzen 7 9800X3D, RTX 4090). DLSS, FSR, ultrawide and HDR (new in 1.1.0) and the mouse and keyboard controls (new in 1.2.0) have had much less testing. Other hardware hasn't been tested yet, so please [report problems](https://github.com/JAYHUD7/thornhollow/issues) with your graphics card, your frame rate setting and where in the game you were.
 
 ## Legal
 
