@@ -33,6 +33,8 @@ An unofficial native Windows port of *Star Fox Adventures* (GameCube), running w
 
 **You need your own copy of the game.** No game files are included.
 
+**Open source:** the full source code is in this repository. See [Source code](#source-code) for where things are and how to build it.
+
 ## What it does
 
 - **High frame rates:** 60, 90, 120, 144, 165, 200 or 240 FPS. Movement, physics and cutscenes are tied to time, not frames, so the game keeps its normal speed.
@@ -89,6 +91,41 @@ In the game, press **L3 + R3** or **Esc** for the menu. The full list of control
 ## Tested
 
 The game has been played from start to finish at 240 FPS on one high-end PC (Ryzen 7 9800X3D, RTX 4090). DLSS, FSR, ultrawide and HDR (new in 1.1.0) and the mouse and keyboard controls (new in 1.2.0) have had much less testing. Other hardware hasn't been tested yet, so please [report problems](https://github.com/JAYHUD7/thornhollow/issues) with your graphics card, your frame rate setting and where in the game you were.
+
+## Source code
+
+Everything `Thornhollow.exe` is built from is here, except the NVIDIA and AMD SDKs, which have their own licenses. The code can be a little ahead of the latest release.
+
+| Folder | What's in it |
+|---|---|
+| [`port/src/pc`](port/src/pc) | Written for Thornhollow: the launcher, menus, mouse and keyboard, trophies and updater |
+| [`port`](port) | The rest of the port layer, from Foxhollow, with Thornhollow's changes |
+| [`game`](game) | The game code, from SFA-Decomp and Foxhollow, with the changes that make it run right above 60 FPS |
+| [`game/include/main/frame_timing.h`](game/include/main/frame_timing.h) | How the high frame rate code works |
+| [`extern/aurora`](extern/aurora) | [Aurora](https://github.com/encounter/aurora), the graphics layer, with DLSS, FSR, HDR and ultrawide added |
+| [`extern/musyx`](extern/musyx), [`extern/borealis`](extern/borealis) | Sound and app support libraries |
+| [`port/mods/better_aiming`](port/mods/better_aiming) | The Better Aiming mod by derNeonLeon |
+| [`tools`](tools) | Scripts that draw the logo and launcher art |
+
+### Building on Windows
+
+You need Visual Studio with the C++ tools, LLVM (`clang-cl` and `llvm-nm`), CMake 3.25 or newer, and Ninja. The other libraries download during setup.
+
+1. Get the [NVIDIA DLSS SDK](https://github.com/NVIDIA/DLSS) 310.9.16 and [AMD FidelityFX SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) 2.4.0, and put them here:
+   - `sdk/nvidia-dlss-310.9.16` (with `include` and `lib` inside)
+   - `sdk/amd-fidelityfx-2.4.0` (with `Kits/FidelityFX` inside)
+2. Open the **x64 Native Tools Command Prompt for VS** in this folder and run:
+
+```bat
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DFOXHOLLOW_DEBUG_SHORTCUTS=OFF -DCMAKE_C_COMPILER=clang-cl -DCMAKE_CXX_COMPILER=clang-cl
+cmake --build build --target foxhollow
+```
+
+3. Copy `Thornhollow.exe` and the DLLs next to it from `build` into a folder with a [release](https://github.com/JAYHUD7/thornhollow/releases) in it. The release has the launcher art, the mods, and the DLSS and FSR files.
+
+### License
+
+Foxhollow and the code added for Thornhollow are [CC0](LICENSE). The libraries in `extern` keep their own licenses, which are in their folders.
 
 ## Legal
 
