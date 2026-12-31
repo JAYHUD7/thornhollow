@@ -562,6 +562,12 @@ void build_news() {
       pos = end + 1;
     }
   }
+  rows.push_back(row_header("1.3.1"));
+  line("Esc now pauses the game, like in other PC games. Enter opens the Thornhollow menu.");
+  line("F5 quick saves and F9 quick loads. F9 loads right away without asking. You can change both on the Controls page.");
+  line("Right click is now only the shield. It no longer puts the staff away; Q does that.");
+  line("Fixed the game running a little too fast at times above 60 FPS. It was easy to see in Krystal's first Krazoa test.");
+  line("Fixed tails that could twitch for a moment while you moved around, above 60 FPS.");
   rows.push_back(row_header("1.3.0: THE TROPHY UPDATE"));
   line("30 new trophies, 64 in total, with a Platinum for unlocking all the others.");
   line("New Trophies page in the launcher. It shows what you have, how to get the rest and how far along you are.");
@@ -574,8 +580,6 @@ void build_news() {
   line("The whole item menu works from the mouse: wheel to pick, left click to use, side buttons to change page, right click to close.");
   line("Many keys have moved. The new ones are all on the Controls page.");
   line("Fixed the Earthquake shockwave, the screen shake and the disguise sparkles, which could be missing. This helps controller players too.");
-  rows.push_back(row_header("1.1.1"));
-  line("Took out DLAA because it could freeze the graphics card and close the game. DLSS and FSR are still here.");
 }
 void rebuild() {
   sDirty = false;

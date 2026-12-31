@@ -86,7 +86,7 @@ Compared with Foxhollow 1.0.30 in December 2026. "Not built in" means it doesn't
 
 When a new version is out, an update button shows up under **PLAY** in the launcher (from version 1.0.1 on). Your saves, settings and disc stay as they are. The launcher's **What's New** page shows what changed in each version (from 1.2.0 on).
 
-In the game, press **L3 + R3** or **Esc** for the menu. The full list of controls is in `README.txt`.
+In the game, press **L3 + R3** or **Enter** for the menu. **Esc** pauses, **F5** quick saves and **F9** quick loads (new in 1.3.1). The full list of controls is in `README.txt`.
 
 ## Tested
 

@@ -299,7 +299,7 @@ void dialog_pump();  // delivers finished dialogs on the main thread
 
 // ---- updates (launcher) ---------------------------------------------------------------------------------------
 extern bool gCardReady;  // the memory card file is there and usable
-inline constexpr const char* kVersion = "1.3.0";
+inline constexpr const char* kVersion = "1.3.1";
 enum UpdateState { UpNone, UpChecking, UpCurrent, UpAvailable, UpDownloading, UpUnpacking, UpReady, UpFailed };
 int update_state();
 int update_percent();
